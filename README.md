@@ -19,3 +19,12 @@ Security Awareness Coach is a free, browser-based tool from the [Zion App Networ
 - [Prompt Shield](https://ziontechgroup.com/prompt-shield/) — LLM security testing ([repo](https://github.com/Zion-support/prompt-shield))
 - 🗂️ Full directory: https://ziontechgroup.com/apps/ · [GitHub catalog](https://github.com/Zion-support/zion-support.github.io/tree/main/apps)
 🌐 [Network Index](https://github.com/Zion-support/zion-network/blob/main/APPS_NETWORK.md) · [Customer Success & Retention](https://github.com/Zion-support/zion-network/blob/main/network/customer-success-retention.md) · [Status](https://zion-support.github.io/zion-status/) · [Plans](https://zion-support.github.io/plans/) · [Portal](https://zion-support.github.io/zion-portal/)
+
+## Separate fictional procurement scope and payment-change verification
+
+A documented purchase scope does not verify a new payment destination. If a request contains a new contact number, neither replying to that message nor using that number is independent verification. When an independently recorded contact is unavailable, keep the change paused; report internally without confidential details, record owner and next check. No checklist data transfers, supplier changes, purchase decisions or payments occur in either exercise.
+- English: https://ziontechgroup.com/ai-procurement-copilot/#scope-example
+- Português (Brasil): https://ziontechgroup.com/ai-procurement-copilot/index-pt-br.html#scope-example
+- Español: https://ziontechgroup.com/ai-procurement-copilot/index-es.html#scope-example
+- Français: https://ziontechgroup.com/ai-procurement-copilot/index-fr.html#scope-example
+- Deutsch: https://ziontechgroup.com/ai-procurement-copilot/index-de.html#scope-example
